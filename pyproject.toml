@@ -3,7 +3,7 @@ requires = ["setuptools>=64", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pytoon"
+name = "pytoon-lite"
 version = "0.1.0"
 description = "Lightweight Python encoder/decoder for TOON (Token-Oriented Object Notation)"
 readme = "README.md"
